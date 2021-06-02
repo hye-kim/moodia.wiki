@@ -1,0 +1,44 @@
+### `Users`
+
+- `GET` `api/users/` - returns all users
+- `POST` `api/users` - creates a new user
+- `GET` `api/users/:userId` - returns specific user's information
+- `PUT` `api/users/:userId` - edits a specific user's information
+
+### `Session`
+
+- `POST` `api/session` - logs in a user
+- `DELETE` `api/session` - logs out a user
+
+### `Moods`
+
+- `GET` `api/moods/` - returns a user's moods
+- `POST` `api/moods/` - creates a mood rating for a particular day
+- `PUT` `api/moods/` - edits a user's mood rating for a particular day
+- `DELETE` `api/moods/` - deletes a user's mood rating for a particular day
+
+### `Goals`
+
+- `GET` `api/goals/` - returns a user's goals
+- `POST` `api/goals/` - creates a goal
+- `PUT` `api/goals/` - edits a goal
+- `DELETE` `api/goals/` - deletes a goal
+
+- `GET` `api/goals/:goalId` - returns goal information
+- `POST` `api/goals/:goalId` - creates a step for a goal
+- `PUT` `api/goals/:goalId` - edits a step for a goal
+- `DELETE` `api/goals/:goalId` - deletes a step for a goal
+
+### `Habits`
+
+- `GET` `api/habits/` - returns a user's habits
+- `POST` `api/habits/` - creates a habit
+- `PUT` `api/habits/` - edits a habit
+- `DELETE` `api/habits/` - deletes a habit
+
+### `Observations`
+
+- `GET` `api/observations/` - returns a user's observations
+- `POST` `api/observations/` - creates an observation
+- `PUT` `api/observations/` - edits an observation
+- `DELETE` `api/observations/` - deletes an observation
