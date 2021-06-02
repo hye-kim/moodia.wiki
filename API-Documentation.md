@@ -24,7 +24,7 @@
 - `PUT` `api/goals/` - edits a goal
 - `DELETE` `api/goals/` - deletes a goal
 
-- `GET` `api/goals/:goalId` - returns goal information
+- `GET` `api/goals/:goalId` - returns a goal's information
 - `POST` `api/goals/:goalId` - creates a step for a goal
 - `PUT` `api/goals/:goalId` - edits a step for a goal
 - `DELETE` `api/goals/:goalId` - deletes a step for a goal
@@ -35,6 +35,10 @@
 - `POST` `api/habits/` - creates a habit
 - `PUT` `api/habits/` - edits a habit
 - `DELETE` `api/habits/` - deletes a habit
+
+- `GET` `api/habits/:habitId` - returns a habit's information
+- `POST` `api/habits/:habitId` - creates a habit completion
+- `PUT` `api/habits/:habitId` - edits a habit completion
 
 ### `Observations`
 
