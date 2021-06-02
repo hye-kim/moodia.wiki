@@ -34,7 +34,7 @@
 | --------------- | ------------- | ----------------------------- |
 | `id`            | integer       | serial, not null, primary key |
 | `created_at`    | date          | not null                      |
-| `completed_at`  | date          | not null                      |
+| `completed_at`  | date          |                               |
 | `title`         | string        | not null                      |
 | `user_id`       | integer       | not null, foreign key         |
 
