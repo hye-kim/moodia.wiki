@@ -14,20 +14,20 @@
 
 - `GET` `api/moods/` - returns a user's moods
 - `POST` `api/moods/` - creates a mood rating for a particular day
-- `PUT` `api/moods/` - edits a user's mood rating for a particular day
-- `DELETE` `api/moods/` - deletes a user's mood rating for a particular day
+- `PUT` `api/moods/:moodId` - edits a user's mood rating for a particular day
+- `DELETE` `api/moods/:moodId` - deletes a user's mood rating for a particular day
 
 ### `Goals`
 
 - `GET` `api/goals/` - returns a user's goals
 - `POST` `api/goals/` - creates a goal
-- `PUT` `api/goals/` - edits a goal
-- `DELETE` `api/goals/` - deletes a goal
+- `PUT` `api/goals/:goalId` - edits a goal
+- `DELETE` `api/goals/:goalId` - deletes a goal
 
-- `GET` `api/goals/:goalId` - returns a goal's information
-- `POST` `api/goals/:goalId` - creates a step for a goal
-- `PUT` `api/goals/:goalId` - edits a step for a goal
-- `DELETE` `api/goals/:goalId` - deletes a step for a goal
+- `GET` `api/goals/:goalId/steps` - returns a goal's information
+- `POST` `api/goals/:goalId/steps` - creates a step for a goal
+- `PUT` `api/goals/:goalId/steps/:stepId` - edits a step for a goal
+- `DELETE` `api/goals/:goalId/:stepId` - deletes a step for a goal
 
 ### `Habits`
 
@@ -36,13 +36,13 @@
 - `PUT` `api/habits/` - edits a habit
 - `DELETE` `api/habits/` - deletes a habit
 
-- `GET` `api/habits/:habitId` - returns a habit's information
-- `POST` `api/habits/:habitId` - creates a habit completion
-- `PUT` `api/habits/:habitId` - edits a habit completion
+- `GET` `api/habits/:habitId/completions` - returns a habit's information
+- `POST` `api/habits/:habitId/completions` - creates a habit completion
+- `PUT` `api/habits/:habitId/completions/:completionId` - edits a habit completion
 
 ### `Observations`
 
 - `GET` `api/observations/` - returns a user's observations
 - `POST` `api/observations/` - creates an observation
-- `PUT` `api/observations/` - edits an observation
-- `DELETE` `api/observations/` - deletes an observation
+- `PUT` `api/observations/:id` - edits an observation
+- `DELETE` `api/observations/:id` - deletes an observation
